@@ -1,0 +1,42 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: black;
+  overflow: hidden;
+  font-family: Arial, sans-serif;
+}
+
+.title {
+  color: white;
+  text-align: center;
+  padding: 20px;
+  z-index: 100;
+  position: relative;
+}
+
+.space {
+  width: 100vw;
+  height: 100vh;
+  position: relative;
+}
+
+.star {
+  position: absolute;
+  font-size: 2rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.star:hover {
+  transform: scale(1.3);
+}
+
+.star:focus {
+  outline: none;
+  text-shadow: 0 0 15px yellow;
+  transform: scale(1.4);
+}
